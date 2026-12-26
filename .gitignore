@@ -1,0 +1,16 @@
+# Build outputs, downloaded binaries, and local caches
+dist/
+deps/
+发布/
+website/data/
+website/downloads/
+ui/avatar.png
+*.exe
+*.dll
+*.zip
+*.tar.gz
+*.tgz
+*.part
+*.log
+.DS_Store
+Thumbs.db

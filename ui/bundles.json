@@ -1,0 +1,110 @@
+[
+  {
+    "id": "magisk",
+    "name": "Magisk",
+    "v": "31.1",
+    "url": "https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk",
+    "sha": "89cefac0a318afa39fb3880c45c87b036c05bc1ebf02a7a715b7f8d7c26ac6e7",
+    "size": 10679283,
+    "kind": "apk"
+  },
+  {
+    "id": "ksu",
+    "name": "KernelSU",
+    "v": "3.3.2",
+    "url": "https://github.com/tiann/KernelSU/releases/download/v3.3.2/KernelSU_v3.3.2_32767-release.apk",
+    "sha": "6ec8cf9be90b88328e9298702b43be42c1d12f8843c34dddf8de6bee38115790",
+    "size": 14877611,
+    "kind": "apk"
+  },
+  {
+    "id": "next",
+    "name": "KernelSU Next",
+    "v": "3.4.2",
+    "url": "https://github.com/KernelSU-Next/KernelSU-Next/releases/download/v3.4.2/KernelSU_Next_v3.4.2_33355-release.apk",
+    "sha": "774a5511f7034a4930e881114e202319cbdc34c5aaaa5c7c6b6d2902364e4c58",
+    "size": 16682167,
+    "kind": "apk"
+  },
+  {
+    "id": "apatch",
+    "name": "APatch",
+    "v": "11307",
+    "url": "https://github.com/bmax121/APatch/releases/download/11307/APatch_11307_6ccd02f_HEAD-release-signed.apk",
+    "sha": "ebe74d0c404d438bae4a3195708463ec70e9e4e54450b51a991cc9e735e57be5",
+    "size": 7415690,
+    "kind": "apk"
+  },
+  {
+    "id": "libchecker",
+    "name": "LibChecker",
+    "v": "2.5.5.1",
+    "url": "https://github.com/LibChecker/LibChecker/releases/download/2.5.5.1/LibChecker-2.5.5.1.2a0850a-2955-foss-release.apk",
+    "sha": "a553dbda2195246fc2a606270df62b19a934ab03e309497c5d6c4a65050d9f28",
+    "size": 4302969,
+    "kind": "apk"
+  },
+  {
+    "id": "shizuku",
+    "name": "Shizuku",
+    "v": "13.6.0",
+    "url": "https://github.com/RikkaApps/Shizuku/releases/download/v13.6.0/shizuku-v13.6.0.r1086.2650830c-release.apk",
+    "sha": "6e273ab0e991c4e79bc8b1bbb9b9dd739ccac1a8712a541a214078886b7b790f",
+    "size": 2571773,
+    "kind": "apk"
+  },
+  {
+    "id": "scrcpy",
+    "name": "scrcpy",
+    "v": "5.2",
+    "kind": "mirror",
+    "size": 11573683,
+    "url": "https://github.com/Genymobile/scrcpy/releases/download/v5.2/scrcpy-win64-v5.2.zip",
+    "sha": "f5f70ed1f7fa09577f1b6d79743623bfd52f325c5e4d3c37eec6771d8234e0fa"
+  },
+  {
+    "id": "googleusb",
+    "name": "Google USB Driver",
+    "v": "r13",
+    "kind": "driver",
+    "size": 8682039,
+    "url": "https://dl.google.com/android/repository/usb_driver_r13-windows.zip",
+    "sha": "360b01d3dfb6c41621a3a64ae570dfac2c9a40cca1b5a1f136ae90d02f5e9e0b"
+  },
+  {
+    "id": "miusb",
+    "name": "小米 USB Driver",
+    "v": "Mi Unlock 7.6.727.43",
+    "kind": "driver",
+    "size": 119872700,
+    "url": "https://cdn.cnbj1.fds.api.mi-img.com/flash-tool/miflash_unlock_7.6.727.43.zip",
+    "sha": "99a3cd6186a9135c319652556cfb8c176743844af1b63070b81f9f4919d064b0"
+  },
+  {
+    "id": "payloaddumper",
+    "name": "payload-dumper-go",
+    "v": "2.1.0",
+    "kind": "tool",
+    "size": 3542058,
+    "url": "https://github.com/ssut/payload-dumper-go/releases/download/2.1.0/payload-dumper-go_2.1.0_windows_amd64.tar.gz",
+    "sha": "45483c54bdd9219b8dcdb757256e7ce7a2bf9552d0e43f32e03389a1f0c55b15"
+  },
+  {
+    "id": "edlng",
+    "name": "edl-ng",
+    "v": "1.6.0",
+    "kind": "tool",
+    "size": 3400267,
+    "url": "https://github.com/strongtz/edl-ng/releases/download/v1.6.0/edl-ng-windows-x64.zip",
+    "sha": "8b935fa5525b9faaccba2640a7721053c2dfd39b02211bd7c938ccd635eeb413"
+  },
+  {
+    "id": "antumbra",
+    "name": "Penumbra Antumbra",
+    "v": "2.0.0",
+    "kind": "tool",
+    "size": 7154616,
+    "url": "https://github.com/shomykohai/penumbra/releases/download/v2.0.0/antumbra.exe",
+    "sha": "adc18d2a21a74a29946361da4896e414f5a6d1a2e0fe41e9c862962a666a13b2"
+  }
+]
